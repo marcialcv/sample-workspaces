@@ -1,0 +1,9 @@
+Bundle-Name: Liferay Portal Security SSO OpenID Connect Implementation-fragment-override
+Bundle-SymbolicName: com.liferay.portal.security.sso.openid.connect.impl.fragment.override
+Bundle-Version: 1.0.0
+Fragment-Host: com.liferay.portal.security.sso.openid.connect.impl
+Export-Package:\
+	com.liferay.portal.security.sso.openid.connect.internal,\
+	com.liferay.portal.security.sso.openid.connect.internal.exception
+Liferay-Service: true
+-dsannotations-options: inherit
